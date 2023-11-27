@@ -1,5 +1,6 @@
-# MENTOR:-DR.SWATI MAVINKATTIMATH
-## TEAM MEMBERS:-
+# A-10
+## TEAM MEMBERS DETAILS: 
+### MENTOR:-DR.SWATI MAVINKATTIMATH
 |SL.NO | NAME | ROLL.NO |HOBBIES | PHOTO|
 |-----|-------|---------|------|------------|
 |01   |PRAVEEN WAKKUNDMATH|24|BADMINTON,SWIMMING,TRAVELLING|![image](https://github.com/vanishree575/vanishree/assets/146186425/e0e6c075-3cf4-44dc-8790-e9e414773ffd)
